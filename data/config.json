@@ -1,0 +1,16 @@
+{
+  "build": "kady-3e54f3",
+  "stack": [
+    "ruby",
+    "python",
+    "java",
+    "go"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 152,
+  "rev": "ucmb-6fc7"
+}
