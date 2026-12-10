@@ -1,0 +1,3 @@
+# runtime pins for american-truck-simulator-tool-2026 (kady-3e54f3)
+click>=8,<9
+# 7zqb-7c74
