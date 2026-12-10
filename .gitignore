@@ -1,0 +1,7 @@
+# kady-3e54f3
+*.exe
+__pycache__/
+.venv/
+*.egg-info/
+*.log
+# 6qc3-fb6c
