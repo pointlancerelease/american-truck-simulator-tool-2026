@@ -1,0 +1,5 @@
+# american-truck-simulator-tool-2026 gems (build kady-3e54f3)
+source "https://rubygems.org"
+
+gem "rake"
+# sujx-e8b8
